@@ -11,7 +11,7 @@
   <link rel="icon" href="icons/icon-192.svg">
   <link rel="apple-touch-icon" href="icons/icon-192.svg">
   <title>Riders to the Sea | রাইডার্স টু দ্য সি অডিওবুক</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style-v5.css">
 </head>
 <body>
   <header class="header">
@@ -22,11 +22,11 @@
     </div>
   </header>
 
-  <nav class="tabs">
-    <button class="tab active" data-tab="overview">ওভারভিউ</button>
-    <button class="tab" data-tab="script">স্ক্রিপ্ট</button>
-    <button class="tab" data-tab="analysis">বিশ্লেষণ</button>
-    <button class="tab" data-tab="listen">শুনুন (TTS)</button>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="overview" role="tab">ওভারভিউ</button>
+    <button class="tab" data-tab="script" role="tab">স্ক্রিপ্ট</button>
+    <button class="tab" data-tab="analysis" role="tab">বিশ্লেষণ</button>
+    <button class="tab" data-tab="listen" role="tab">শুনুন (TTS)</button>
   </nav>
 
   <main>
@@ -158,6 +158,6 @@
     <button id="install-btn" class="install-btn hidden">📲 অ্যাপ ইনস্টল করুন</button>
   </footer>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js"></script>
 </body>
 </html>
